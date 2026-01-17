@@ -13,6 +13,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import ProtectedRoutesAuth from './components/ProtectedRoutesAuth/ProtectedRoutesAuth'
 import ProtectedRoutes from './components/ProtectedRoutes/ProtectedRoutes'
 import ContactInfo from './components/ContactInfo/ContactInfo'
+import NewsInfo from './components/NewsInfo/NewsInfo'
 
 function App() {
 
@@ -25,7 +26,8 @@ function App() {
       {path:"login",element:<ProtectedRoutesAuth><LoginForm/></ProtectedRoutesAuth>},
       {path:"signup",element:<ProtectedRoutesAuth><SignupForm/></ProtectedRoutesAuth>},
       {path:"dashboard",element:<ProtectedRoutes><DashboardHome/></ProtectedRoutes>},
-      {path:"contact-info",element:<ProtectedRoutes><ContactInfo/></ProtectedRoutes>}
+      {path:"contact-info",element:<ProtectedRoutes><ContactInfo/></ProtectedRoutes>},
+      {path:"news-info",element:<ProtectedRoutes><NewsInfo/></ProtectedRoutes>}
     ]
   
   }
