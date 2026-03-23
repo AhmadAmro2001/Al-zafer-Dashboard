@@ -14,6 +14,7 @@ import ProtectedRoutesAuth from './components/ProtectedRoutesAuth/ProtectedRoute
 import ProtectedRoutes from './components/ProtectedRoutes/ProtectedRoutes'
 import ContactInfo from './components/ContactInfo/ContactInfo'
 import NewsInfo from './components/NewsInfo/NewsInfo'
+import AnalysisPage from './components/AnalysisPage/AnalysisPage'
 
 function App() {
 
@@ -22,12 +23,13 @@ function App() {
 
   let routes = createBrowserRouter([{
     path: "", element:<Layout/>, children:[
-      {index:true,element:<DashboardHome/>},
+      {index:true,element:<ProtectedRoutes><DashboardHome/></ProtectedRoutes>},
       {path:"login",element:<ProtectedRoutesAuth><LoginForm/></ProtectedRoutesAuth>},
       {path:"signup",element:<ProtectedRoutesAuth><SignupForm/></ProtectedRoutesAuth>},
       {path:"dashboard",element:<ProtectedRoutes><DashboardHome/></ProtectedRoutes>},
       {path:"contact-info",element:<ProtectedRoutes><ContactInfo/></ProtectedRoutes>},
-      {path:"news-info",element:<ProtectedRoutes><NewsInfo/></ProtectedRoutes>}
+      {path:"news-info",element:<ProtectedRoutes><NewsInfo/></ProtectedRoutes>},
+      {path:"analysis",element:<AnalysisPage/>}
     ]
   
   }
