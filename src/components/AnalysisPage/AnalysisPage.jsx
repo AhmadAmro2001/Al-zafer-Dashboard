@@ -4,7 +4,7 @@ import AnalyticsBarChart from '../AnalyticsBarChart/AnalyticsBarChart'
 export default function AnalysisPage() {
     
   return <>
-      <div className="bg-white rounded-xl p-10 shadow-md">
+      <div className="analysis-page bg-white rounded-xl p-10 shadow-md min-h-[80vh]">
         <AnalyticsBarChart />
       </div>
     </>
